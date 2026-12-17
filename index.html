@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TogoChange – Rouble vers FCFA</title>
+<meta name="claude:search" content="Site d'un service d'envoi d'argent de la Russie vers le Togo : et du Togo vers la Russie, entre roubles et francs CFA. Le visiteur choisit le sens, saisit un montant, voit ce qui sera reçu au taux du jour, puis commande par WhatsApp. Page vert, jaune et rouge, style transfert d'argent ou bureau de change.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#006a4e;--gd:#004b37;--y:#ffce00;--r:#d21034;--bg:light-dark(#fff,#0f1814);--ink:light-dark(#10201a,#eef4f0);--mute:light-dark(#4c5f57,#a9bbb2);--card:light-dark(#f3f7f4,#17241e);--line:light-dark(#d8e3dc,#2a3a32)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--gd);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:800 22px Archivo,sans-serif;display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:28px;height:20px;background:linear-gradient(var(--g) 0 20%,var(--y) 20% 40%,var(--g) 40% 60%,var(--y) 60% 80%,var(--g) 80%);position:relative;border-radius:2px}
+.logo i::before{content:"";position:absolute;left:0;top:0;width:12px;height:12px;background:var(--r)}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+.links a{text-decoration:none;opacity:.9}
+.links a:hover{opacity:1;text-decoration:underline}
+</style>
+<nav><div class="w">
+  <a class="logo" href="#top"><i></i>TogoChange</a>
+  <div class="links"><a href="#comment">Comment ça marche</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--g);color:#fff;padding:56px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);font-weight:800}
+.hero p.lead{font-size:18px;max-width:34em;margin:18px 0 26px;color:#e3f1ea}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:99px;font-size:15px}
+.calc{background:#fff;color:#10201a;border-radius:18px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.25);border-top:8px solid var(--y)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#e7efe9;border-radius:12px;padding:5px;margin-bottom:16px}
+.tabs button{min-height:44px;border:0;border-radius:9px;background:none;color:#4c5f57;font:700 16px Archivo,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--g);color:#fff}
+.f{display:block;border:2px solid #d8e3dc;border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.f:focus-within{border-color:var(--g)}
+.f small{display:block;color:#4c5f57;font-size:13px;font-weight:600}
+.f div{display:flex;align-items:center;gap:10px}
+.f input{border:0;outline:0;width:100%;font:800 30px Archivo,sans-serif;color:#10201a;background:none;padding:2px 0}
+.f b{font:700 18px Archivo,sans-serif;color:#4c5f57}
+.out{background:#f3f7f4;border-color:transparent}
+.out input{color:var(--g)}
+.rate{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14px;color:#4c5f57;margin:4px 2px 16px}
+.rate strong{color:#10201a}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border:0;border-radius:12px;background:var(--r);color:#fff;font:700 18px Archivo,sans-serif;cursor:pointer;text-decoration:none}
+.cta:hover{filter:brightness(1.08)}
+.cta.alt{background:none;color:var(--g);min-height:44px;font-size:16px;margin-top:6px;text-decoration:underline}
+.warn{color:var(--r);font-size:14px;min-height:20px;margin:0 2px 8px}
+.note{font-size:13px;color:#4c5f57;margin:12px 2px 0}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero{padding:36px 0 44px}}
+</style>
+<header class="hero" id="top"><div class="w">
+  <div>
+    <h1>Roubles et francs CFA, dans les deux sens, le jour même.</h1>
+    <p class="lead">Vous êtes en Russie et voulez aider votre famille au Togo ? Vous me remettez des roubles, elle reçoit des FCFA sur son Mobile Money. Votre famille au Togo veut vous envoyer de l'argent ? Elle envoie des FCFA, vous recevez des roubles sur votre carte russe.</p>
+    <div class="chips"><span>T-Money et Flooz au Togo</span><span>Carte bancaire en Russie</span><span>Taux affiché à l'avance</span><span>Suivi par WhatsApp</span></div>
+  </div>
+  <form class="calc" id="calc" autocomplete="off">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="t1" data-d="rt" aria-selected="true">Russie → Togo</button>
+      <button type="button" role="tab" id="t2" data-d="tr" aria-selected="false">Togo → Russie</button>
+    </div>
+    <label class="f"><small id="lblA">Vous envoyez</small><div><input id="amtA" inputmode="decimal" value="10000" aria-label="Montant envoyé"><b id="curA">RUB</b></div></label>
+    <label class="f out"><small id="lblB">Votre proche reçoit</small><div><input id="amtB" inputmode="decimal" aria-label="Montant reçu"><b id="curB">FCFA</b></div></label>
+    <div class="rate"><span>Taux du jour : <strong id="rateTxt"></strong></span><span id="dateTxt"></span></div>
+    <p class="warn" id="warn" aria-live="polite"></p>
+    <a class="cta" id="orderTg" href="#">Commander sur Telegram</a>
+    <a class="cta alt" id="order" href="#">ou sur WhatsApp</a>
+    <p class="note">Taux et numéro donnés à titre d'exemple : à remplacer par les vôtres.</p>
+  </form>
+</div></header>
+
+<style>
+.band{padding:64px 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.step{background:var(--card);border-radius:16px;padding:24px;border:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--y);color:#10201a;display:grid;place-items:center;font:800 20px Archivo,sans-serif;margin-bottom:14px}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{margin:0;color:var(--mute)}
+.sub{color:var(--mute);max-width:40em;margin:10px 0 0;font-size:17px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="comment"><div class="w">
+  <h2 id="stepsTitle">Russie → Togo en trois étapes</h2>
+  <p class="sub">Tout se fait depuis votre téléphone. Vous savez avant de payer combien va être reçu de l'autre côté.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.info{background:var(--gd);color:#fff;padding:56px 0}
+.info .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.info b{display:block;font:800 clamp(28px,3.6vw,40px) Archivo,sans-serif;color:var(--y)}
+.info span{color:#d4e7dd}
+@media(max-width:760px){.info .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="info"><div class="w" id="info"></div></section>
+
+<style>
+.faq{display:grid;gap:12px;margin-top:28px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px;list-style-position:outside}
+details p{margin:0 0 16px;color:var(--mute)}
+</style>
+<section class="band" id="faq"><div class="w">
+  <h2>Questions fréquentes</h2>
+  <div class="faq" id="faqList"></div>
+</div></section>
+
+<style>
+.contact{background:var(--y);color:#10201a;padding:56px 0}
+.contact .w{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.contact h2{max-width:16em}
+.contact p{margin:8px 0 0;font-size:17px}
+.contact .cta{width:auto;padding:0 28px;background:var(--gd)}
+footer{background:#0b1310;color:#a9bbb2;padding:24px 0;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="contact" id="contact"><div class="w">
+  <div>
+    <h2>Une question avant d'envoyer ?</h2>
+    <p>Écrivez-moi sur Telegram, ou sur WhatsApp au <strong id="waTxt"></strong></p>
+  </div>
+  <a class="cta" id="order2" href="#">Écrire sur Telegram</a>
+</div></section>
+<footer><div class="w"><span>© <span id="yr"></span> TogoChange · Russie ⇄ Togo</span><span>Service de change entre particuliers</span></div></footer>
+
+<script>
+{
+/* ===== À MODIFIER : vos réglages ===== */
+const CONFIG = {
+  // Prix P2P du jour (à mettre à jour) — 1 USDT =
+  usdtAchatRub: 88,        // Bybit : prix pour ACHETER 1 USDT avec des roubles
+  usdtVenteRub: 82,        // Bybit : prix reçu en VENDANT 1 USDT contre des roubles
+  usdtVenteXof: 621,       // Binance : FCFA reçus en VENDANT 1 USDT (T-Money)
+  usdtAchatXof: 616,       // Binance : FCFA payés pour ACHETER 1 USDT (T-Money)
+  margeVersTogo: 0.30,     // votre gain par rouble, Russie → Togo
+  margeVersRussie: 0.25,   // votre gain par rouble, Togo → Russie
+  telegramBot: "TogoChange_bot", // nom de votre bot Telegram, sans @
+  minimum: 3000,         // montant minimum, en roubles
+  whatsapp: "79999230617", // votre numéro WhatsApp, format international sans + ni espaces
+  delai: "1 à 3 heures"
+};
+/* ===================================== */
+
+const $ = id => document.getElementById(id);
+const fmt = (n, d=0) => n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const num = s => parseFloat(String(s).replace(/\s/g,'').replace(/\u202f/g,'').replace(',','.')) || 0;
+// coût réel par rouble, puis marge ; arrondi toujours en votre faveur
+const tRT = Math.floor((CONFIG.usdtVenteXof/CONFIG.usdtAchatRub - CONFIG.margeVersTogo)*100)/100;  // FCFA reçus pour 1 RUB envoyé
+const tTR = Math.ceil((CONFIG.usdtAchatXof/CONFIG.usdtVenteRub + CONFIG.margeVersRussie)*100)/100; // FCFA à payer pour 1 RUB reçu
+const A = $('amtA'), B = $('amtB');
+let dir = 'rt';
+
+const DIRS = {
+  rt: {curA:'RUB',curB:'FCFA',lblA:'Vous envoyez depuis la Russie',lblB:'Votre proche reçoit au Togo',taux:tRT,
+       title:'Russie → Togo en trois étapes',
+       steps:[['Calculez et commandez','Indiquez le montant en roubles, puis cliquez sur « Commander sur WhatsApp ». Le message est déjà rédigé.'],
+              ['Envoyez vos roubles','Je vous confirme le montant et vous donne les coordonnées pour le virement par carte bancaire russe, ou la remise en main propre.'],
+              ['Votre proche reçoit les FCFA','Dès réception, j\'envoie les francs CFA sur le T-Money ou le Flooz de votre proche au Togo. Vous recevez la preuve d\'envoi.']]},
+  tr: {curA:'FCFA',curB:'RUB',lblA:'Votre proche envoie depuis le Togo',lblB:'Vous recevez en Russie',taux:tTR,
+       title:'Togo → Russie en trois étapes',
+       steps:[['Calculez et commandez','Indiquez le montant en FCFA, puis cliquez sur « Commander sur WhatsApp ». Le message est déjà rédigé.'],
+              ['Votre proche envoie les FCFA','Je vous donne le numéro T-Money ou Flooz sur lequel votre proche au Togo fait le dépôt.'],
+              ['Vous recevez les roubles','Dès réception, je vire les roubles sur votre carte bancaire russe. Vous recevez la preuve du virement.']]}
+};
+
+$('dateTxt').textContent = new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+$('yr').textContent = new Date().getFullYear();
+$('waTxt').textContent = '+' + CONFIG.whatsapp.replace(/(\d)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3 $4 $5');
+$('order2').href = `https://t.me/${CONFIG.telegramBot}`;
+
+// montants en roubles et en FCFA pour la direction courante
+function calc(from){
+  const D = DIRS[dir];
+  if(dir==='rt'){ // A = RUB, B = FCFA
+    if(from==='A') B.value = fmt(Math.floor(num(A.value)*D.taux));
+    else A.value = fmt(Math.ceil(num(B.value)/D.taux));
+    return {rub:num(A.value), xof:num(B.value)};
+  } else {        // A = FCFA, B = RUB
+    if(from==='A') B.value = fmt(Math.floor(num(A.value)/D.taux));
+    else A.value = fmt(Math.ceil(num(B.value)*D.taux));
+    return {rub:num(B.value), xof:num(A.value)};
+  }
+}
+
+function update(from){
+  const D = DIRS[dir], m = calc(from);
+  $('rateTxt').textContent = `1 RUB = ${fmt(D.taux,2)} FCFA`;
+  $('warn').textContent = m.rub && m.rub < CONFIG.minimum ? `Montant minimum : ${fmt(CONFIG.minimum)} RUB (${fmt(Math.ceil(CONFIG.minimum*D.taux))} FCFA)` : '';
+  const msg = dir==='rt'
+    ? `Bonjour, je veux envoyer ${fmt(m.rub)} RUB au Togo (${fmt(m.xof)} FCFA reçus, taux ${fmt(D.taux,2)}).`
+    : `Bonjour, je veux recevoir ${fmt(m.rub)} RUB en Russie contre ${fmt(m.xof)} FCFA envoyés du Togo (taux ${fmt(D.taux,2)}).`;
+  $('order').href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  $('orderTg').href = `https://t.me/${CONFIG.telegramBot}?start=${dir}_${Math.round(dir==='rt'?m.rub:m.xof)}`;
+}
+
+function setDir(d){
+  const old = calc('A'); dir = d; const D = DIRS[d];
+  for(const k of ['curA','curB','lblA','lblB']) $(k).textContent = D[k];
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected', b.dataset.d===d));
+  // garde le même montant en roubles d'une direction à l'autre
+  if(d==='rt') A.value = fmt(old.rub || 10000); else A.value = fmt(Math.round((old.rub||10000)*D.taux/1000)*1000);
+  $('stepsTitle').textContent = D.title;
+  $('steps').innerHTML = D.steps.map((s,i)=>`<div class="step"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+  update('A');
+}
+
+A.addEventListener('input',()=>update('A'));
+B.addEventListener('input',()=>update('B'));
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>setDir(b.dataset.d)));
+$('calc').addEventListener('submit',e=>e.preventDefault());
+setDir('rt');
+
+const info = [
+  [fmt(tRT,2),'FCFA pour 1 ₽ · Russie → Togo'],
+  [fmt(tTR,2),'FCFA pour 1 ₽ · Togo → Russie'],
+  [CONFIG.delai,'délai habituel'],
+  [fmt(CONFIG.minimum)+' ₽','montant minimum']
+];
+$('info').innerHTML = info.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+
+const faq = [
+  ['Pourquoi deux taux différents ?','Le taux dépend du sens de l\'envoi. Les deux sont calculés à partir du taux du marché du jour et affichés avant toute commande.'],
+  ['Le taux peut-il changer ?','Oui, il est mis à jour régulièrement. Le taux confirmé sur WhatsApp au moment de votre commande est celui qui s\'applique, même s\'il change ensuite.'],
+  ['Ma famille au Togo peut-elle m\'envoyer de l\'argent en Russie ?','Oui. Choisissez « Togo → Russie » dans le calculateur : votre proche dépose des FCFA par T-Money ou Flooz, et vous recevez des roubles sur votre carte russe.'],
+  ['Y a-t-il des frais en plus ?','Non. Le montant affiché dans le calculateur est exactement ce que votre proche reçoit.'],
+  ['De quoi ai-je besoin pour envoyer ?','Le nom de votre proche, son numéro T-Money (Togocom) ou Flooz (Moov Africa) et le montant en roubles.'],
+  ['Comment savoir que l\'argent est arrivé ?','Je vous envoie sur WhatsApp la capture de la transaction Mobile Money, et votre proche reçoit un SMS de confirmation.'],
+  ['Puis-je envoyer depuis une autre ville que Saint-Pétersbourg ?','Oui, le virement en roubles se fait par carte bancaire depuis n\'importe quelle ville de Russie.']
+];
+$('faqList').innerHTML = faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
