@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TogoChange – Rouble vers FCFA</title>
-<meta name="claude:search" content="Site d'un service d'envoi d'argent de la Russie vers le Togo : et du Togo vers la Russie, entre roubles et francs CFA. Le visiteur choisit le sens, saisit un montant, voit ce qui sera reçu au taux du jour, puis commande par WhatsApp. Page vert, jaune et rouge, style transfert d'argent ou bureau de change.">
+<meta name="claude:search" content="Site d'un service d'envoi d'argent de la Russie vers le Togo : et du Togo vers la Russie, entre roubles et francs CFA. Paiement en roubles par SBP. Le visiteur choisit le sens, saisit un montant, voit ce qui sera reçu au taux du jour, puis commande par WhatsApp. Page vert, jaune et rouge, style transfert d'argent ou bureau de change.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -70,7 +70,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;mi
   <div>
     <h1>Roubles et francs CFA, dans les deux sens, le jour même.</h1>
     <p class="lead">Vous êtes en Russie et voulez aider votre famille au Togo ? Vous me remettez des roubles, elle reçoit des FCFA sur son Mobile Money. Votre famille au Togo veut vous envoyer de l'argent ? Elle envoie des FCFA, vous recevez des roubles sur votre carte russe.</p>
-    <div class="chips"><span>T-Money et Flooz au Togo</span><span>Carte bancaire en Russie</span><span>Taux affiché à l'avance</span><span>Suivi par WhatsApp</span></div>
+    <div class="chips"><span>T-Money et Flooz au Togo</span><span>Paiement SBP (СБП) en Russie</span><span>Taux affiché à l'avance</span><span>Suivi sur Telegram</span></div>
   </div>
   <form class="calc" id="calc" autocomplete="off">
     <div class="tabs" role="tablist">
@@ -172,13 +172,13 @@ const DIRS = {
   rt: {curA:'RUB',curB:'FCFA',lblA:'Vous envoyez depuis la Russie',lblB:'Votre proche reçoit au Togo',taux:tRT,
        title:'Russie → Togo en trois étapes',
        steps:[['Calculez et commandez','Indiquez le montant en roubles, puis cliquez sur « Commander sur WhatsApp ». Le message est déjà rédigé.'],
-              ['Envoyez vos roubles','Je vous confirme le montant et vous donne les coordonnées pour le virement par carte bancaire russe, ou la remise en main propre.'],
+              ['Payez par SBP (СБП)','Le bot vous donne le numéro, la banque et le nom pour un virement SBP instantané depuis votre appli bancaire. Envoyez-lui la capture du virement.'],
               ['Votre proche reçoit les FCFA','Dès réception, j\'envoie les francs CFA sur le T-Money ou le Flooz de votre proche au Togo. Vous recevez la preuve d\'envoi.']]},
   tr: {curA:'FCFA',curB:'RUB',lblA:'Votre proche envoie depuis le Togo',lblB:'Vous recevez en Russie',taux:tTR,
        title:'Togo → Russie en trois étapes',
        steps:[['Calculez et commandez','Indiquez le montant en FCFA, puis cliquez sur « Commander sur WhatsApp ». Le message est déjà rédigé.'],
               ['Votre proche envoie les FCFA','Je vous donne le numéro T-Money ou Flooz sur lequel votre proche au Togo fait le dépôt.'],
-              ['Vous recevez les roubles','Dès réception, je vire les roubles sur votre carte bancaire russe. Vous recevez la preuve du virement.']]}
+              ['Vous recevez les roubles','Dès réception, je vous envoie les roubles par SBP sur votre numéro de téléphone, dans votre banque russe. Vous recevez la preuve du virement.']]}
 };
 
 $('dateTxt').textContent = new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
@@ -241,6 +241,7 @@ const faq = [
   ['Le taux peut-il changer ?','Oui, il est mis à jour régulièrement. Le taux confirmé sur WhatsApp au moment de votre commande est celui qui s\'applique, même s\'il change ensuite.'],
   ['Ma famille au Togo peut-elle m\'envoyer de l\'argent en Russie ?','Oui. Choisissez « Togo → Russie » dans le calculateur : votre proche dépose des FCFA par T-Money ou Flooz, et vous recevez des roubles sur votre carte russe.'],
   ['Y a-t-il des frais en plus ?','Non. Le montant affiché dans le calculateur est exactement ce que votre proche reçoit.'],
+  ['Comment payer en roubles ?','Par SBP (СБП), le virement instantané par numéro de téléphone, depuis l\'appli de n\'importe quelle banque russe (Сбербанк, Т-Банк, ВТБ, Альфа…). Le bot vous donne les coordonnées exactes au moment de la commande.'],
   ['De quoi ai-je besoin pour envoyer ?','Le nom de votre proche, son numéro T-Money (Togocom) ou Flooz (Moov Africa) et le montant en roubles.'],
   ['Comment savoir que l\'argent est arrivé ?','Je vous envoie sur WhatsApp la capture de la transaction Mobile Money, et votre proche reçoit un SMS de confirmation.'],
   ['Puis-je envoyer depuis une autre ville que Saint-Pétersbourg ?','Oui, le virement en roubles se fait par carte bancaire depuis n\'importe quelle ville de Russie.']
