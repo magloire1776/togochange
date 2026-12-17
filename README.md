@@ -1,4 +1,4 @@
-# TogoChange
+# Ablodé Pay
 
 Site du service de change rouble ⇄ franc CFA (Russie ⇄ Togo).
 
